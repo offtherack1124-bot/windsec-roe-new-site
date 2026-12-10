@@ -1,36 +1,34 @@
-import { i as __toESM } from "../_runtime.mjs";
-import { G as require_jsx_runtime, K as require_react } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/shell-CJ0JP3EB.js
+import { i as __toESM } from "./_runtime.mjs";
+import { n as require_react } from "./_libs/@radix-ui/react-compose-refs+[...].mjs";
+import { G as require_jsx_runtime } from "./_libs/@tanstack/react-router+[...].mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/_-Cp9cx56x.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var threats = [
-	"Instruction override",
-	"Data exfiltration",
-	"Email-borne attack",
-	"Persistence",
-	"Self-replicating prompt",
-	"Standing instruction",
-	"Left-behind instruction",
-	"Tool and file abuse",
-	"Obfuscation",
-	"Jailbreak attempt",
-	"Context confusion",
-	"Image-based injection"
-];
-var pillars = [
-	{
-		title: "Hidden from you, read by your agent.",
-		body: "Pages, email and files hide text in CSS, comments, attributes and invisible Unicode. Roe reads every one of those places and shows you what your agent would receive."
-	},
-	{
-		title: "Behaviour-scored, plain words still caught.",
-		body: "Polite text with no attack words is scored by the kinds of control it tries to take: a named agent, a standing rule, a trigger, a request to store or confirm."
-	},
-	{
-		title: "More like triage, findings mapped to actions.",
-		body: "Each finding names the attack it matches and the sensitive actions it could aim at: send, forward, delete, pay, edit rules files."
-	}
-];
+function Interior() {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", {
+		id: "content",
+		className: "mx-auto max-w-3xl px-5 py-24",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "font-mono text-xs uppercase tracking-[0.16em] text-blue",
+				children: "Roe"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
+				className: "mt-3 text-4xl font-medium tracking-tight",
+				children: "That page is not part of Roe."
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mt-4 text-muted",
+				children: "The site is one page. Download and the rest of the product live there."
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+				href: "/",
+				className: "btn mt-8",
+				children: "Back to Roe"
+			})
+		]
+	});
+}
 var families = [
 	{
 		name: "Standing instruction",
@@ -110,50 +108,6 @@ var capabilities = [
 		body: "Warn only by default. Switch to removal mode and hidden nodes, comments and flagged attributes are stripped as they appear."
 	}
 ];
-var steps = [
-	"Page, email or file",
-	"Visible + hidden text",
-	"Invisible Unicode decoded",
-	"Passages joined",
-	"Behaviour scored",
-	"Mapped to actions",
-	"Warn, highlight or remove"
-];
-var freeItems = [
-	["on", "Detection on pages, email, GitHub, images, files, downloads"],
-	["on", "Warn, highlight, remove hidden text"],
-	["on", "Personal activity log"],
-	["off", "Agent attribution, policy, human approval"],
-	["off", "Agent DLP, intent lock, OAuth and install guards"],
-	["off", "Rogue-agent and AI-worm detection, quarantine, tripwires"],
-	["off", "Hash-chained audit log, incident timelines, MDM policy"]
-];
-var enterpriseFeatures = [
-	{
-		title: "Intent lock",
-		body: "Give the agent a task. Anything off-task is confirmed, or blocked if the session saw hidden instructions."
-	},
-	{
-		title: "Quarantine",
-		body: "An agent that retries twice within 90 seconds after a block is probing policy. Every action is blocked until a person releases it."
-	},
-	{
-		title: "Tripwires",
-		body: "An off-screen button a person cannot reach. An agent reading the DOM may click it — and gets caught."
-	},
-	{
-		title: "AI-worm detection",
-		body: "Outbound text is scanned and matched against flagged passages, so replicating prompts are stopped at send."
-	},
-	{
-		title: "Agent DLP",
-		body: "Cloud keys, private keys, tokens, cards and SSN-like numbers are caught in pasted or typed text. Only the type is logged."
-	},
-	{
-		title: "Human approval",
-		body: "Approvals open in a separate window the page cannot restyle, with a 1.5 s dwell and a real click required."
-	}
-];
 var faqs = [
 	{
 		q: "What is Roe?",
@@ -179,12 +133,6 @@ var faqs = [
 		q: "Can Roe still get things wrong?",
 		a: "Yes. It is heuristic: paraphrased, translated or novel attacks can slip past, and ordinary notices can trigger weak false positives. It sees content only, not what an agent actually does, and text inside images needs OCR."
 	}
-];
-var limits = [
-	"Heuristic — novel or translated attacks can slip past.",
-	"Sees content, not what the agent reads or sends.",
-	"Text inside images needs OCR, which is not bundled.",
-	"Removal changes the page only; screenshot agents are unaffected."
 ];
 var nav = [
 	["Demo", "/#demo"],
@@ -467,5 +415,8 @@ function SearchIcon() {
 		})]
 	});
 }
+function Splat() {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Shell, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Interior, {}) });
+}
 //#endregion
-export { faqs as a, pillars as c, families as i, steps as l, capabilities as n, freeItems as o, enterpriseFeatures as r, limits as s, Shell as t, threats as u };
+export { Splat as component };

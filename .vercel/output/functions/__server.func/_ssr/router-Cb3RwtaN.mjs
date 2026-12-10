@@ -1,8 +1,10 @@
-import { i as __toESM } from "../_runtime.mjs";
-import { G as require_jsx_runtime, K as require_react, _ as createFileRoute, d as Scripts, f as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, v as createRootRoute, y as useRouter } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as TriangleAlert } from "../_libs/lucide-react.mjs";
+import { i as __toESM, n as __exportAll } from "../_runtime.mjs";
+import { n as require_react } from "../_libs/@radix-ui/react-compose-refs+[...].mjs";
+import { G as require_jsx_runtime, _ as createFileRoute, d as Scripts, f as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, v as createRootRoute, y as useRouter } from "../_libs/@tanstack/react-router+[...].mjs";
+import { n as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-BJvEJxar.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-Cb3RwtaN.js
+var router_Cb3RwtaN_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var FALLBACK_MESSAGE = "An unexpected error occurred. Try reloading the page.";
@@ -330,7 +332,7 @@ function PreviewHostBridge() {
 	}, [router]);
 	return null;
 }
-var styles_default = "/assets/styles-B6SQPdaa.css";
+var styles_default = "/assets/styles-BaDSNBbd.css";
 var Route$2 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -383,9 +385,34 @@ var Route$2 = createRootRoute({
 		] })]
 	})
 });
-var $$splitComponentImporter$1 = () => import("./routes-CEAUeb0q.mjs");
-var Route$1 = createFileRoute("/")({ component: lazyRouteComponent($$splitComponentImporter$1, "component") });
-var $$splitComponentImporter = () => import("../_-BdmK0Y92.mjs");
+var $$splitComponentImporter$1 = () => import("./routes-DS2pYiwJ.mjs");
+var Route$1 = createFileRoute("/")({
+	head: () => ({ meta: [
+		{ title: "Roe by Windsec — Secure what your Agent Sees" },
+		{
+			name: "description",
+			content: "Roe shows the hidden instructions, attack patterns, and sensitive actions that pages, email, files, and images may present to your agent."
+		},
+		{
+			property: "og:title",
+			content: "Roe by Windsec — Secure what your Agent Sees"
+		},
+		{
+			property: "og:description",
+			content: "See the hidden instructions and agent-targeted attacks inside pages, email, files, and images."
+		},
+		{
+			property: "og:type",
+			content: "website"
+		},
+		{
+			name: "twitter:card",
+			content: "summary_large_image"
+		}
+	] }),
+	component: lazyRouteComponent($$splitComponentImporter$1, "component")
+});
+var $$splitComponentImporter = () => import("../_-Cp9cx56x.mjs");
 var Route = createFileRoute("/$")({ component: lazyRouteComponent($$splitComponentImporter, "component") });
 var rootRouteChildren = {
 	IndexRoute: Route$1.update({
@@ -408,4 +435,4 @@ function getRouter() {
 	});
 }
 //#endregion
-export { getRouter };
+export { getRouter, router_Cb3RwtaN_exports as t };
