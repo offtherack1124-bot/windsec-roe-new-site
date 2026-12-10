@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Roe by Windsec",
+      "hasCanvas": false,
+      "bodyTextLen": 6551,
+      "bodyTextHash": "cfd0692564e6c2e0c730fe12bf19f69c4c74c768415f1c4660007f3cd16bdd87",
+      "bodyTextPrefix": "Skip to content AGENT VISIBILITY / BROWSER SECURITY ROE GitHub M",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Roe by Windsec",
+      "hasCanvas": false,
+      "bodyTextLen": 6510,
+      "bodyTextHash": "e503b1f74335a4afda0fe81a1b4cc2e5182de77246e42b4a15b5eab0a25b949e",
+      "bodyTextPrefix": "Skip to content WINDSEC ROE GitHub ROE / 0.5 BY WINDSEC · OPEN S",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
